@@ -1,0 +1,6 @@
+google-cloud-pubsub
+google-cloud-bigquery
+python-dotenv 
+pandas
+db-dtypes
+folium
